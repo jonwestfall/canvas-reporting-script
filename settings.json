@@ -1,0 +1,9 @@
+{
+    "CANVAS_API_URL": "https://yourinst.instructure.com/api/v1",
+    "ACCESS_TOKEN": "YOURTOKEN",
+    "SMTPPassword": "YOURSMTPPASSWORD",
+    "to": "YOUR@email.com",
+    "from": "YOUR@email.com",
+    "SMTPServer": "mail.whatever.wht",
+    "COURSE_IDS": [46106, 45579]
+}
